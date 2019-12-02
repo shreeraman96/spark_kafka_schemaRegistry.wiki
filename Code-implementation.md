@@ -1,6 +1,6 @@
 ### Here is the breakdown and implementation of the code 
 
-The sample data that we will be using can be found [here] and(https://github.com/shreeraman96/spark_kafka_schemaRegistry/blob/master/src/main/resources/dataset/sampledata.csv) and the schema can be found [here](https://github.com/shreeraman96/spark_kafka_schemaRegistry/blob/master/src/main/resources/schema/sample.avsc)
+The sample data that we will be using can be found [here](https://github.com/shreeraman96/spark_kafka_schemaRegistry/blob/master/src/main/resources/dataset/sampledata.csv) and the schema can be found [here](https://github.com/shreeraman96/spark_kafka_schemaRegistry/blob/master/src/main/resources/schema/sample.avsc)
 
 **Setting up spark session:**
 
